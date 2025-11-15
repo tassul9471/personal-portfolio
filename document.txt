@@ -1,0 +1,24 @@
+Personal Portfolio Website
+
+Project Overview:
+Create a simple personal portfolio website to showcase your profile, skills, and contact information. The project focuses on building a clean layout using HTML and styling it with CSS while ensuring responsiveness for mobile devices.
+
+Requirements:
+1. HTML Structure
+Header section with name/title and navigation.
+About the section with a short bio.
+Contact section with contact details.
+
+2. CSS Styling
+Apply colours, fonts, and layout styles to make the website visually appealing.
+
+3. Responsiveness
+ Ensure the website looks good on all devices including mobile phones and tablets.
+
+4. Additional Elements
+Include a profile image.
+Provide contact information such as email, phone number, or social links.
+
+Technologies Used:
+HTML5 – For structuring the website.
+CSS3 – For styling and responsive design.
